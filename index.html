@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="quiz-header">
+            <h1><i class="fas fa-brain"></i> Knowledge Challenge</h1>
+            <div class="progress-container">
+                <div class="progress-bar"></div>
+                <div class="progress-text">Question <span id="current-question">1</span> of <span id="total-questions">5</span></div>
+            </div>
+            <div class="score-container">
+                <span class="score-label">Score:</span>
+                <span id="score">0</span>
+            </div>
+        </header>
+
+        <main class="quiz-container">
+            <div class="quiz-card">
+                <div class="question-section">
+                    <h2 id="question">Question will appear here</h2>
+                    <div class="question-counter">
+                        <i class="fas fa-question-circle"></i>
+                        <span id="question-category">General Knowledge</span>
+                    </div>
+                </div>
+
+                <div class="options-section">
+                    <div class="option" data-index="0">
+                        <span class="option-label">A</span>
+                        <p class="option-text">Option A</p>
+                        <div class="option-feedback"></div>
+                    </div>
+                    <div class="option" data-index="1">
+                        <span class="option-label">B</span>
+                        <p class="option-text">Option B</p>
+                        <div class="option-feedback"></div>
+                    </div>
+                    <div class="option" data-index="2">
+                        <span class="option-label">C</span>
+                        <p class="option-text">Option C</p>
+                        <div class="option-feedback"></div>
+                    </div>
+                    <div class="option" data-index="3">
+                        <span class="option-label">D</span>
+                        <p class="option-text">Option D</p>
+                        <div class="option-feedback"></div>
+                    </div>
+                </div>
+
+                <div class="feedback-section">
+                    <div id="feedback" class="feedback-message"></div>
+                </div>
+
+                <div class="action-section">
+                    <button id="next-btn" class="btn btn-primary">
+                        <span>Next Question</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button id="submit-btn" class="btn btn-submit">
+                        <span>Submit Answer</span>
+                        <i class="fas fa-check-circle"></i>
+                    </button>
+                    <button id="restart-btn" class="btn btn-restart">
+                        <span>Restart Quiz</span>
+                        <i class="fas fa-redo"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="results-container">
+                <div class="results-card">
+                    <div class="results-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h2>Quiz Completed!</h2>
+                    <p class="results-text">You scored</p>
+                    <div class="final-score">
+                        <span id="final-score">0</span>
+                        <span class="score-out-of">/ 100</span>
+                    </div>
+                    <div class="results-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Correct: <strong id="correct-answers">0</strong></span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Incorrect: <strong id="incorrect-answers">0</strong></span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Time: <strong id="quiz-time">0</strong>s</span>
+                        </div>
+                    </div>
+                    <button id="play-again-btn" class="btn btn-primary">
+                        <span>Play Again</span>
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Syntecxhub <i class="fas fa-heart"></i> | Professional Quiz App</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
